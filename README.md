@@ -12,6 +12,13 @@ python -m pip install -U google-genai
 export GEMINI_API_KEY="your-key"
 python errors.py build.log
 ```
+## Pipeline
+A GitHub Actions workflow (run manually) fails a build on purpose.
+The script then analyses the log and shows the result on the run summary.
+The API key is stored as a GitHub secret.
+
+- First run: traceback lines were filtered out, so I added them.
+- AI explanations can be wrong (it once named the wrong swapped letters).
 
 ## Test results (made-up logs)
 | Test | Result | Notes |
@@ -28,6 +35,6 @@ python errors.py build.log
 - Retry temporary errors, stop on permanent ones.
 
 ## Limits
-- Only reads lines containing "error" or "warn".
+- Only reads error, warning and traceback lines.
 - Masking misses formats such as "password is abc".
 - Use made-up logs only, not real company data.
