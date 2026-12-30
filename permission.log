@@ -1,0 +1,3 @@
+INFO  Running deploy script
+ERROR ./deploy.sh: Permission denied
+ERROR Pipeline step failed with exit code 126
