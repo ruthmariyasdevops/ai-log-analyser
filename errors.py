@@ -13,7 +13,9 @@ if not os.path.isfile(sys.argv[1]):
 lines = []
 with open(sys.argv[1]) as file:
     for line in file:
-        if "error" in line.lower() or "warn" in line.lower():
+        # if "error" in line.lower() or "warn" in line.lower():/
+        text = line.lower()
+        if "error" in text or "warn" in text or "traceback" in text or 'file "' in text:
             # safe = re.sub(r"(password|token|secret|api_key)=\S+", r"\1=****", line, flags=re.IGNORECASE)
             safe = re.sub(r"(password|token|secret|api_key)(\s*[=:]\s*)\S+", r"\1\2****", line, flags=re.IGNORECASE)
             lines.append(safe.strip())
