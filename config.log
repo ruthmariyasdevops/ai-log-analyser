@@ -1,0 +1,5 @@
+INFO  Starting application
+WARN  Environment variable DB_HOST is not set, using default: localhost
+INFO  Connecting to database
+ERROR Connection refused at localhost:5432
+ERROR Application exited with code 1
