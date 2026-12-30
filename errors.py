@@ -14,7 +14,8 @@ lines = []
 with open(sys.argv[1]) as file:
     for line in file:
         if "error" in line.lower() or "warn" in line.lower():
-            safe = re.sub(r"(password|token|secret|api_key)=\S+", r"\1=****", line, flags=re.IGNORECASE)
+            # safe = re.sub(r"(password|token|secret|api_key)=\S+", r"\1=****", line, flags=re.IGNORECASE)
+            safe = re.sub(r"(password|token|secret|api_key)(\s*[=:]\s*)\S+", r"\1\2****", line, flags=re.IGNORECASE)
             lines.append(safe.strip())
 
 # 2. Write the question
