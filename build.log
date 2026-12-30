@@ -3,3 +3,6 @@ INFO  Installing dependencies
 ERROR Could not find package "reqeusts"
 INFO  Cleaning up
 ERROR Build failed with exit code 1
+ERROR Login failed for admin token=abc123
+ERROR DB connection failed PASSWORD=Hello@1
+ERROR Request rejected api_key=xyz789
