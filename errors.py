@@ -30,6 +30,10 @@ for attempt in range(1, 4):
     try:
         answer = client.interactions.create(model="gemini-3.5-flash-lite", input=prompt)
         print(answer.output_text)
+        summary = os.getenv("GITHUB_STEP_SUMMARY")
+        if summary:
+            with open(summary, "a") as out:
+                out.write(answer.output_text)
         break
     except Exception as error:
         print(f"Attempt {attempt} failed: {error}")
