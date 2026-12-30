@@ -1,0 +1,3 @@
+INFO  Starting web server
+ERROR Bind failed: port 8080 already in use
+ERROR Service exited with code 1

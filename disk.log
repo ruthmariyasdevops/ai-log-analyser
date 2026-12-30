@@ -1,0 +1,3 @@
+INFO  Deploy started
+ERROR Failed to write file: No space left on device
+ERROR Deployment failed with exit code 1
